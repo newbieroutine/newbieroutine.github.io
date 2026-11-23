@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="Corn Tools makes small Chrome extensions: ClickRow, for repetitive clicks, form filling and data entry from spreadsheets, and YouTube Transcript &amp; Subtitle Exporter, which saves captions as TXT, SRT, VTT or Markdown.">
+<meta name="description" content="Corn Tools makes small Chrome extensions: ClickRow, for repetitive clicks, form filling and data entry from spreadsheets, and YouTube Transcript &amp; Subtitle Exporter, which saves captions as TXT, SRT, VTT or Markdown and, with Pro, transcribes videos without captions with AI.">
 <title>Corn Tools</title>
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="stylesheet" href="style.css">
@@ -17,10 +17,11 @@
   "applicationCategory": "BrowserApplication",
   "operatingSystem": "Chrome",
   "url": "https://chromewebstore.google.com/detail/mjhdknbgcillemmhmmjkanheiajodfmj",
-  "description": "Free Chrome extension that exports YouTube transcripts and subtitles as TXT, SRT, VTT or Markdown (Obsidian, Notion), or copies them to ChatGPT, Claude or NotebookLM.",
+  "description": "Chrome extension that exports YouTube transcripts and subtitles as TXT, SRT, VTT or Markdown (Obsidian, Notion), or copies them to ChatGPT, Claude or NotebookLM. Free for videos with captions; Pro adds AI transcription for videos without captions.",
   "publisher": {"@type": "Organization", "name": "Corn Tools", "url": "https://newbieroutine.github.io/"},
   "offers": [
-    {"@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD"}
+    {"@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD"},
+    {"@type": "Offer", "name": "Pro (AI transcription)", "price": "4.99", "priceCurrency": "USD"}
   ]
 }
 </script>
@@ -47,7 +48,7 @@
 <h2>Products</h2>
 <ul>
   <li><a href="clickrow.html"><strong>ClickRow</strong></a>: repetitive clicks, form filling, and data entry from spreadsheets. Free; ClickRow Pro is $14.99 one-time.</li>
-  <li><a href="#youtube-transcript-exporter"><strong>YouTube Transcript &amp; Subtitle Exporter</strong></a>: save a video's captions as a text file. Free.</li>
+  <li><a href="#youtube-transcript-exporter"><strong>YouTube Transcript &amp; Subtitle Exporter</strong></a>: save a video's captions as a text file; Pro ($4.99 one-time) adds AI transcription for videos without captions.</li>
 </ul>
 
 <h2 id="clickrow">ClickRow</h2>
@@ -85,10 +86,10 @@
 </div>
 
 <h3>Your data stays in your browser</h3>
-<p>The captions are fetched from the YouTube page and turned into a file on your computer. They are not sent to me or to any server. No account, no ads, no analytics. Details are in the <a href="privacy.html">Privacy Policy</a> and the extension&#39;s <a href="https://newbieroutine.github.io/transcript-exporter-privacy/">privacy policy</a>.</p>
+<p>The captions are fetched from the YouTube page and turned into a file on your computer. They are not sent to me or to any server. No account, no ads, no analytics. The optional Pro AI transcription is different: it sends short audio clips of the video you are playing to our server to turn speech into text, and stores neither the audio nor the text. Details are in the <a href="privacy.html">Privacy Policy</a> and the extension&#39;s <a href="https://newbieroutine.github.io/transcript-exporter-privacy/">privacy policy</a>.</p>
 
 <h3>Price</h3>
-<p>This extension is free, with no limit on how many videos. See <a href="pricing.html">Pricing</a>.</p>
+<p>Exporting a single video is free, with no limit, and will stay free. Pro ($4.99, one-time) adds AI transcription for videos that have no captions. See <a href="pricing.html">Pricing</a>.</p>
 </main>
 <footer class="site">
   <div class="wrap">
